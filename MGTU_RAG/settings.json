@@ -1,0 +1,17 @@
+{
+  "project": "training4",
+  "profile": "profiles/baseline.json",
+  "epochs": 3,
+  "patience": 2,
+  "limit": 0,
+  "batch": 10,
+  "chars": 26000,
+  "reuse_identical": true,
+  "allowed_embeddings": [],
+  "allowed_contexts": [],
+  "auto_batch": true,
+  "focused": true,
+  "check_every": 10,
+  "short_limit": 100,
+  "reuse_short": true
+}

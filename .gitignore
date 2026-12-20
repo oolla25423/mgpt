@@ -1,0 +1,25 @@
+Crawler/data/
+*.log
+*.db
+*.env
+__pycache__/
+
+# Local corpus, demos with question sets, and runtime state
+/Practice/
+/Diagnostics/full_benchmark.json
+/test_receipt.json
+/SHA256SUMS.txt
+/MGTU_RAG/sample/
+/MGTU_RAG/examples/
+/MGTU_RAG/documents/
+/MGTU_RAG/inbox/
+/MGTU_RAG/exchange/
+/MGTU_RAG/models/
+/MGTU_RAG/work/
+/MGTU_RAG/.venv/
+*.sqlite*
+*.gguf
+*.safetensors
+*.zip
+*.pem
+*.key

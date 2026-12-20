@@ -1,0 +1,3 @@
+# Optional. Offline demo and lexical retrieval use only Python.
+pypdf>=5.1,<10
+numpy>=1.26,<3

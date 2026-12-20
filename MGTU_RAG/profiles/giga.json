@@ -1,0 +1,28 @@
+{
+  "model": "qwen3.5:9b",
+  "embedding": "giga",
+  "rule": 1,
+  "ctx": 4096,
+  "agent": false,
+  "tuning": {
+    "lex_k": 20,
+    "dense_k": 20,
+    "lex_weight": 1.0,
+    "dense_weight": 1.0,
+    "rrf_k": 60,
+    "context_k": 5,
+    "group_ids": true,
+    "patterns": false,
+    "examples": 0,
+    "rerank": "none",
+    "query_prefix": null,
+    "temperature": 0.0,
+    "top_p": 0.9,
+    "top_k": 40,
+    "seed": 42,
+    "max_tokens": 460,
+    "embed_batch": 24,
+    "dense_window": 0,
+    "dense_overlap": 0
+  }
+}

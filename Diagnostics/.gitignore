@@ -1,0 +1,6 @@
+__pycache__/
+*.sqlite*
+*PRIVATE*
+contrast_*/
+*.log
+.env

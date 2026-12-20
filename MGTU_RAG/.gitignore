@@ -1,0 +1,11 @@
+work/
+*.sqlite*
+models/
+inbox/
+documents/
+.venv/
+__pycache__/
+*.pyc
+.env
+exchange/
+*.jsonl.private

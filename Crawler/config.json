@@ -1,0 +1,24 @@
+{
+  "data_dir": "data",
+  "delay_ms": 1800,
+  "max_requests_per_run": 50000,
+  "max_total_bytes": 21474836480,
+  "max_file_bytes": 262144000,
+  "max_parse_bytes": 20971520,
+  "max_depth": 40,
+  "max_attempts": 3,
+  "max_url_variants_per_path": 10000,
+  "timeout_ms": 180000,
+  "allowed_domains": [
+    "magtu.ru"
+  ],
+  "seeds": [
+    "https://www.magtu.ru/",
+    "https://www.magtu.ru/faq.html",
+    "https://www.cdo.magtu.ru/",
+    "https://www.pifk.magtu.ru/",
+    "https://en.magtu.ru/",
+    "https://timetable.magtu.ru/",
+    "https://newlms.magtu.ru/"
+  ]
+}
